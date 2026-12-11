@@ -20,6 +20,6 @@ isPaid = true;
 console.log(`customer: ${customer}`);
 console.log(`order: ${drink} x ${cupCount}`);
 console.log(`Total Price: $${totalPrice}`);
-console.log(`is Paid ${isPaid}`);
+console.log(`Is Paid: ${isPaid}`);
 console.log(`${typeof drink} ${typeof totalPrice} ${typeof isPaid}`);
 console.log("After pay");
